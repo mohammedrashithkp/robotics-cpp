@@ -1,0 +1,100 @@
+# ============================================================
+# Compiled binaries
+# ============================================================
+# The compiled executable from `g++ sim.cpp -o sim`
+sim
+*.exe
+
+# Object files
+*.o
+*.obj
+*.lo
+*.slo
+
+# Static and shared libraries
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# ============================================================
+# Build directories
+# ============================================================
+build/
+build-*/
+cmake-build-*/
+out/
+bin/
+obj/
+*.cmake
+CMakeCache.txt
+CMakeFiles/
+compile_commands.json
+
+# ============================================================
+# Debug / profiling artifacts
+# ============================================================
+*.dSYM/
+*.dSYM
+vgcore.*
+core
+core.*
+callgrind.out.*
+perf.data
+perf.data.old
+*.gcda
+*.gcno
+*.gcov
+*.profraw
+*.profdata
+
+# ============================================================
+# Editor and IDE files
+# ============================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+.cproject
+.project
+
+# ============================================================
+# OS files
+# ============================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================================================
+# Python (in case you add analysis scripts later)
+# ============================================================
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# ============================================================
+# Environment and secrets
+# ============================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ============================================================
+# Logs and temporary files
+# ============================================================
+*.log
+*.tmp
+*.bak
+*.orig
+*.rej
